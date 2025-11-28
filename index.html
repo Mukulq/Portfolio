@@ -1,0 +1,611 @@
+
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--==================== UNICONS ====================-->
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+        
+        <!--==================== SWIPER CSS ====================-->
+        <link rel="stylesheet" href="./packages/css/swiper-bundle.min.css">
+        
+        <!--==================== CSS ====================-->
+        <link rel="stylesheet" href="./packages/css/styles.css">
+          <!--==================== Java Script ====================-->
+        <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>     
+        
+        <title>Dhruv</title>
+    </head>
+    <body>
+        <!--==================== HEADER ====================-->
+        <header>
+            <div class="logo">MUKUL</div>
+            <input type="checkbox" id="nav_check" hidden>
+            <nav>
+              <ul>
+                <li><a href="#nav_check" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#qualification">Qualification</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+              </ul>
+            </nav>
+             <i class="uil uil-moon change-theme res" id="theme-button"></i>
+            <label for="nav_check" class="hamburger">
+              <div></div>
+              <div></div>
+              <div></div>
+            </label>
+          </header>
+          
+        
+        <!--==================== MAIN ====================-->
+        <main class="main">
+            <!--==================== HOME ====================-->
+            <section class="home section" id="home">
+                <div class="home__container container grid">
+                    <div class="home__content grid">
+                        <div class="home__social">
+                            <a href="https://www.linkedin.com/in/mukul-sharma-509a9a26b/" target="_blank" class="home__social-icon">
+                                <i class="uil uil-linkedin-alt"></i>
+                            </a>
+                            <a href="https://github.com/Mukulq" target="_blank" class="home__social-icon">
+                                <i class="uil uil-github-alt"></i>
+                            </a>
+                                <i class="uil uil-moon change-theme ress home__social-icon" id="theme-button-1"></i>
+                        </div>
+                     
+<div class="home__data">
+    <h1 class="home__title">Hi, I am Mukul Sharma</span></h1>
+    <!-- ROTATING TEXT -->
+    <span id="typed-roles" class="cd-words-wrapper"></span>
+    <br><br>
+    <a href="#contact" class="button button--flex home__button">
+      Contact Me<i class="uil uil-message button__icon"></i>
+    </a>
+  </div>
+  <svg class="home__blob" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <mask id="mask0" mask-type="alpha">
+      <rect fill="white" /> </mask>
+    <image class="home-img" x="5" y="0" width="200" height="200"  xlink:href="packages/images/DM.jpg"/>
+  </svg>
+  
+  <script>
+    // JavaScript to initialize typed.js
+    document.addEventListener('DOMContentLoaded', function() {
+      var typedRoles = new Typed('#typed-roles', {
+        strings: ['Software Developer.', 'Professional Coder.', 'Front-End Developer.'],
+        typeSpeed: 150, // Typing speed in milliseconds
+        backSpeed: 150, // Backspacing speed in milliseconds
+        loop: true // Whether to loop the animation
+      });
+    });
+  </script>
+  
+                </div>
+                
+            </section>
+
+            <!--==================== ABOUT ====================-->
+            <section class="about-section", id="about">
+                <h2 class="section__title">About Me</h2>
+                <span class="section__subtitle">My Introduction</span>
+
+                <div class="about__container container grid">
+                    <img src="packages/images/dp.jpg" alt="" class="about__img">
+                    <div class="about__data">
+                        <p class="about__description">
+                            I am currently a final year undergraduate student pursuing Computer Science Engineering at University Institute of Technology Shimla. As an eager learner, I remain receptive to fresh viewpoints and prospects for both personal and professional advancement. I hold a keen interest in broadening my understanding of software and web development technologies, with a strong desire to achieve expertise in multiple programming languages.</p>
+                                 
+                        
+
+                        <!-- <div class="about__buttons">
+                            <a download="" href="packages/pdf/" class="button button--flex">
+                                Download CV<i class="uil uil-download-alt button__icon"></i>
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+            </section>
+
+            <!--==================== SKILLS ====================-->
+            <section class="skills section" id="skills">
+                <h2 class="section__title">Skills</h2>
+                <span class="section__subtitle">My technical level</span>
+
+                <div class="skills__container container grid">
+                    <div>
+                         <!--==================== SKILL-1 ====================-->
+                       
+                                               <!--==================== SKILLS 2 ====================-->
+                        <div class="skills__content skills__close">
+                            <div class="skills__header">
+                               <i class="uil uil-brackets-curly skills__icon"></i>
+                               <div>
+                                   <h1 class="skills__title">Web Developer</h1>
+                                   <span class="skills__subtitle">More than 1 year</span>
+                               </div>
+
+                               <i class="uil uil-angle-down skills__arrow"></i>
+                            </div>
+                            <div class="skills__list grid">
+                                <div class="skills__data">
+                                    <div class="skills__titles">
+                                        <h3 class="skills__name">HTML</h3>
+                                        <span class="skills__number">90%</span>
+                                    </div>
+                                    <div class="skills__bar">
+                                        <span class="skills__percentage skills__html"></span>
+                                    </div>
+                                </div>
+                               <div class="skills__data">
+                                   <div class="skills__titles">
+                                       <h3 class="skills__name">CSS</h3>
+                                       <span class="skills__number">80%</span>
+                                   </div>
+                                   <div class="skills__bar">
+                                       <span class="skills__percentage skills__css"></span>
+                                   </div>
+                               </div>
+                               <div class="skills__data">
+                                   <div class="skills__titles">
+                                       <h3 class="skills__name">JavaScript</h3>
+                                       <span class="skills__number">80%</span>
+                                   </div>
+                                   <div class="skills__bar">
+                                       <span class="skills__percentage skills__js"></span>
+                                   </div>
+                               </div>
+                               <div class="skills__data">
+                                   <div class="skills__titles">
+                                       <h3 class="skills__name">React JS</h3>
+                                       <span class="skills__number">70%</span>
+                                   </div>
+                                   <div class="skills__bar">
+                                       <span class="skills__percentage skills__react-js"></span>
+                                   </div>
+                               </div>
+                               <div class="skills__data">
+                                   <div class="skills__titles">
+                                       <h3 class="skills__name">Express JS</h3>
+                                       <span class="skills__number">70%</span>
+                                   </div>
+                                   <div class="skills__bar">
+                                       <span class="skills__percentage skills__express-js"></span>
+                                   </div>
+                               </div>
+                               <div class="skills__data">
+                                   <div class="skills__titles">
+                                       <h3 class="skills__name">MongoDB</h3>
+                                       <span class="skills__number">90%</span>
+                                   </div>
+                                   <div class="skills__bar">
+                                       <span class="skills__percentage skills__mongodb"></span>
+                                   </div>
+                               </div>
+                             
+                           </div>
+                       </div>
+                    </div>
+                </div>
+            </section>
+
+              <!--==================== QUALIFICATION ====================-->
+        <section class="qualification__section" id="qualification">
+            <h2 class="section__title">Qualification</h2>
+            <span class="section__subtitle">My personal journey</span>
+
+            <div class="qualification__container container">
+                <div class="qualification__tabs">
+                    <div class="qualification__button button--flex qualification__active" data-target='#education'>
+                        <i class="uil uil-graduation-cap qualification__icon"></i>
+                        Education
+                    </div>
+
+                   
+                </div>
+
+                <div class="qualification__sections">
+            <!--==================== QUALIFICATION CONTENT 1 ====================-->
+            <div class="qualification__content qualification__active" data-content id="education">
+             <!--==================== QUALIFICATION 1 ====================--> 
+             <div class="qualification__data">
+                 <div>
+                     <h3 class="qualification__title">Bachelor of Technology (B.Tech) </h3>
+                     <span class="qualification__subtitle">Himachal Pradesh University(HPU)</span>
+                     <div class="qualification__calendar">
+                        <i class="uil uil-calendar-alt"></i>
+                        2022 - 2026
+                     </div>
+                 </div>
+
+                 <div>
+                     <span class="qualification__rounder"></span>
+                     <span class="qualification__line"></span>
+                 </div>
+             </div>
+             
+             <!--==================== QUALIFICATION 2 ====================--> 
+             <div class="qualification__data">
+                <div></div>
+                <div>
+                   <span class="qualification__rounder"></span>
+                   <span class="qualification__line"></span>
+                </div>
+
+                <div>
+                    <h3 class="qualification__title">Higher Secondary Certificate (HSC)</h3>
+                    <span class="qualification__subtitle">Him Academy Public School, Hamirpur</span>
+                    <div class="qualification__calendar">
+                       <i class="uil uil-calendar-alt"></i>
+                       2020 - 2021
+                    </div>
+                </div>
+            </div> 
+
+            <!--==================== QUALIFICATION 3 ====================--> 
+            <!-- <div class="qualification__data">
+                <div>
+                    <h3 class="qualification__title">Secondary School Certificate (SSC)"</h3>
+                    <span class="qualification__subtitle">D.A.V Sen. Sec. School, Chamba</span>
+                    <div class="qualification__calendar">
+                       <i class="uil uil-calendar-alt"></i>
+                       2019 - 2020
+                    </div>
+                </div>
+
+                <div>
+                    <span class="qualification__rounder"></span>
+                    <span class="qualification__line"></span>
+                </div>
+            </div>  -->
+
+            <!--==================== QUALIFICATION 4 ====================--> 
+            <div class="qualification__data">
+       
+
+                <div>
+                    <h3 class="qualification__title">Secondary School Certificate (SSC)</h3>
+                    <span class="qualification__subtitle">D.A.V Sen. Sec. School, Chamba</span>
+                    <div class="qualification__calendar">
+                       <i class="uil uil-calendar-alt"></i>
+                       2018 - 2019
+                    </div>
+                </div>
+                <div>
+                    <span class="qualification__rounder"></span>
+                    <!-- <span class="qualification__line"></span> -->
+         
+                </div>
+                
+            </div>
+            </div>
+            
+            <!--==================== QUALIFICATION CONTENT 2 ====================-->
+            <div class="qualification__content" data-content id="work">
+                <!--==================== QUALIFICATION 1 ====================--> 
+                <div class="qualification__data">
+                    <div>
+                        <h3 class="qualification__title">Software Developer(Intern)</h3>
+                        <span class="qualification__subtitle">Development Logics Pvt. Ltd.</span>
+                        <div class="qualification__calendar">
+                           <i class="uil uil-calendar-alt"></i>
+                          Oct 2023 - July 2024
+                        </div>
+                    </div>
+   
+                    <div>
+                        <span class="qualification__rounder"></span>
+                        <span class="qualification__line"></span>
+                    </div>
+                </div>
+                
+                <!--==================== QUALIFICATION 2 ====================--> 
+                <!-- <div class="qualification__data">
+                   <div></div>
+                   <div>
+                      <span class="qualification__rounder"></span>
+                      <span class="qualification__line"></span>
+                   </div>
+   
+                   <div>
+                       <h3 class="qualification__title">Banking Assistant</h3>
+                       <span class="qualification__subtitle">rfkrfrf</span>
+                       <div class="qualification__calendar">
+                          <i class="uil uil-calendar-alt"></i>
+                          2019 - 2020
+                       </div>
+                   </div>
+               </div>  -->
+   
+               <!--==================== QUALIFICATION 3 ====================--> 
+               <!-- <div class="qualification__data">
+                   <div>
+                       <h3 class="qualification__title">Data Analyst - Digital banking</h3>
+                       <span class="qualification__subtitle">DFCC Head Officer4t5</span>
+                       <div class="qualification__calendar">
+                          <i class="uil uil-calendar-alt"></i>
+                          2020 - Present
+                       </div>
+                   </div>
+   
+                   <div>
+                       <span class="qualification__rounder"></span>
+            
+                   </div>
+               </div> 
+          
+               </div> 
+             
+               </div>
+            </div> -->
+        </section>
+      
+        <!--==================== SERVICES ====================-->
+        <section class="services section" id="services">
+            <h2 class="section__title">Services</h2>
+            <span class="section__subtitle">What I offer</span>
+
+            <div class="services__container container grid">
+        <!--==================== SERVICES 1 ====================-->  
+          
+        
+        <!--==================== SERVICES 2 ====================--> 
+     <!-- <div class="services__content">
+            <div>
+                <i class="uil uil-money-bill skills__icon"></i>
+                <h3 class="services__title">Content Writer<br> </h3>
+            </div>
+            <span class="button button--flex button--small button--link services__button">
+                View more
+                <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <h4 class="services__modal-title">Content Writer<br></h4>
+                    <i class="uil uil-times services__modal-close"></i>
+
+                    <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>I have submitted articles in HPTU Exam Helper.</p>
+                        </li>
+
+
+                    </ul>
+                </div>
+            </div>
+        </div>   -->
+       
+     <!--==================== SERVICES 3 ====================-->
+        <div class="services__content">
+            <div>
+                <i class="uil uil-arrow services__icon"></i>
+                <h3 class="services__title">Web Developer<br></h3>
+            </div>
+            <span class="button button--flex button--small button--link services__button">
+                View more
+                <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="services__modal">
+                <div class="services__modal-content">
+                    <h4 class="services__modal-title">Web  Developer<br></h4>
+                    <i class="uil uil-times services__modal-close"></i>
+
+                    <ul class="services__modal-services grid">
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>I develop the user interface.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>Webpage development.</p>
+                        </li>
+
+                        <li class="services__modal-service">
+                            <i class="uil uil-check-circle services__modal-icon"></i>
+                            <p>I create Ux element interactions.</p>
+                        </li>
+
+                     
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>    
+        </div>
+        </section>
+        <!--==================== PORTFOLIO ====================-->
+        <section class="portfolio section" id="portfolio">
+
+            <h2 class="section__title">Portfolio</h2>
+            <span class="section__subtitle">Most recent works</span>
+
+            <div class="portfolio__container container swiper-container">
+                <div class="swiper-wrapper">
+        <!--==================== PORTFOLIO 1 ====================-->
+        
+            <div class="portfolio__content grid swiper-slide">
+                <img src="./packages/images/portfolio1.png" alt="" class="portfolio__img">
+
+                <div class="portfolio_">
+                    <h3 class="portfolio__title">PinSphere</h3>
+                    <p class="portfolio__description">PinSphere is a Pinterest-inspired visual discovery and bookmarking web application that allows users to upload, explore, and save images into personalized collections. Built with a responsive masonry-style layout, it provides a smooth browsing experience and clean UI for managing user-generated content. PinSphere includes features like user authentication, image uploads, search, and organized boards, enabling users to curate and share inspiration effortlessly.</p>
+                    <a href="https://github.com/Dhruv180/Employee_Diary" class="button button--flex button--small portfolio__button">
+                        See Here
+                        <i class="uil uil-arrow-right button__icon"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!--==================== PORTFOLIO 2 ====================-->
+        
+            <!-- <div class="portfolio__content grid swiper-slide">
+                <img src="./packages/images/portfolio2.PNG" alt="" class="portfolio__img">
+
+                <div class="portfolio_">
+                    <h3 class="portfolio__title">Hangman Game</h3>
+                    <p class="portfolio__description">Developed a Hangman game application using Flutter, where players can enter custom English phrases for their friends to guess. Implemented a user-friendly interface with intuitive gameplay mechanics, offering two hints per letter to enhance the guessing experience.</p>
+                    <a href="#" class="button button--flex button--small portfolio__button">
+                        Demo
+                        <i class="uil uil-arrow-right button__icon"></i>
+                    </a>
+                </div>
+            </div>  -->
+            
+
+            <!--==================== PORTFOLIO 3 ====================-->
+        
+            <div class="portfolio__content grid swiper-slide">
+                <img src="./packages/images/portfolio2.png" alt="" class="portfolio__img">
+
+                <div class="portfolio_">
+                    <h3 class="portfolio__title">Weatherly</h3>
+                    <p class="portfolio__description">Weatherly is a modern, intuitive weather application that provides real-time temperature, humidity, wind speed, and forecast data for any location. Designed with a clean and responsive UI, Weatherly delivers accurate weather insights powered by external APIs, helping users quickly check current conditions and upcoming forecasts. With features like location search, dynamic weather icons, and smooth UI transitions, Weatherly offers a simple yet elegant way to stay updated with the weather.</p>
+                    <a href="https://github.com/Dhruv180/Weatherly" class="button button--flex button--small portfolio__button">
+                       See Here
+                        <i class="uil uil-arrow-right button__icon"></i>
+                    </a>
+                </div>
+            </div>
+                </div>
+
+            <!-- add arrows-->
+            <div class="swiper-button-next">
+                <i class="uil uil-angle-right-b swiper-portfolio-icon"></i>
+            </div>
+
+            <div class="swiper-button-prev">
+                <i class="uil uil-angle-left-b swiper-portfolio-icon"></i>
+            </div>
+
+            <!-- Add Pagination -->
+            <div class="swiper-pagination"></div>
+            
+        
+        </div>
+
+        </section>
+
+
+       
+      
+        <!--==================== CONTACT ME ====================-->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Contact me</h2>
+            <span class="section__subtitle">Get in touch</span>
+
+            <div class="contact__container container grid">
+                <div>
+                    <div class="contact__information">
+               
+
+                      
+                    </div>
+
+                    <div class="contact__information">
+                        <i class="uil uil-envelope contact__icon"></i>
+
+                        <div>
+                            <h3 class="contact__title">E-mail</h3>
+                            <span class="contatc__subtitle">mukulantani97@gmail.com</span>
+                        </div>
+                    </div>
+
+                    <div class="contact__information">
+                        <i class="uil uil-map-marker contact__icon"></i>
+
+                        <div>
+                            <h3 class="contact__title">Location</h3>
+                            <span class="contatc__subtitle">Shimla, Himachal Pradesh</span>
+                        </div>
+                    </div>
+                </div>
+
+ 
+                <form class="contact__form grid" action="https://api.web3forms.com/submit" method="POST">
+                    <div class="contact__inputs grid">
+                        <div class="contact__content">
+                          <label for="from_name" class="contact__label">Name *</label>
+                          <input type="text" id="from_name" name="name" class="contact__input" maxlength="30" required>
+                         
+                        </div>
+                    
+                        <div class="contact__content">
+                          <label for="email_id" class="contact__label">E-mail *</label>
+                          <input type="email" id="email_id" name="email" class="contact__input" required>
+          
+                        </div>
+                    
+                        <div class="contact__content">
+                          <label for="subject" class="contact__label">Subject *</label>
+                          <input type="text" id="subject" name="subject" class="contact__input" required>
+  
+                        </div>
+                    
+                        <div class="contact__content">
+                          <label for="message" class="contact__label">Message *</label>
+                          <textarea name="msg" id="message" cols="0" rows="7" class="contact__input" required></textarea>
+
+                        </div>
+                    
+                        <div>
+                          <button type="submit" class="button button--flex send">
+                            <span id="sendButton">Send message</span>
+                            <i class="uil uil-message button__icon"></i>
+                          </button>
+                        </div>
+                      </div>
+                <input type="hidden" name="access_key" value="5983c86f-f9b6-4d55-a020-189698dd4698">
+
+                </form>
+                           
+            </div>
+
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="rn-footer-area rn-section-gap section-separator">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="footer-area text-center">
+                <div class="copyright">
+                  <p>Copyright &copy; 2024 <strong>Mukul Sharma</strong></p>
+                  <p>All Rights Reserved</p>
+                </div>
+                <div class="credits">
+                  <p>Designed By <a href="#">Mukul</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    <!--==================== SCROLL TOP ====================-->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="uil uil-arrow-up scrollup__icon"></i>
+    </a>
+    
+
+    <!--==================== SWIPER JS ====================-->
+    <script src="./packages/js/swiper-bundle.min.js"></script>
+
+    <!--==================== MAIN JS ====================-->
+    <script src="./packages/js/main.js"></script>
+    
+
+
+
+</body>
+
+</html>
